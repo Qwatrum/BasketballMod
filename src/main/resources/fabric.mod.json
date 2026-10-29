@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "basketball",
+  "version": "${version}",
+  "name": "Basketball",
+  "description": "",
+  "authors": [],
+  "contact": {},
+  "license": "MIT",
+  "icon": "assets/basketball/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "fabric-datagen": [
+      "de.qwatrum.basketball.client.BasketballDataGenerator"
+    ],
+    "client": [
+      "de.qwatrum.basketball.client.BasketballClient"
+    ],
+    "main": [
+      "de.qwatrum.basketball.Basketball"
+    ]
+  },
+  "mixins": [
+    "basketball.mixins.json",
+    {
+      "config": "basketball.client.mixins.json",
+      "environment": "client"
+    }
+  ],
+  "depends": {
+    "fabricloader": ">=${loader_version}",
+    "fabric-api": "*",
+    "minecraft": "${minecraft_version}"
+  }
+}
