@@ -4,7 +4,9 @@ import de.qwatrum.basketball.entity.ModEntities;
 import de.qwatrum.basketball.entity.custom.BasketballEntity;
 import de.qwatrum.basketball.item.ModItems;
 import net.fabricmc.api.ModInitializer;
+import net.fabricmc.fabric.api.event.player.AttackEntityCallback;
 import net.fabricmc.fabric.api.event.player.UseBlockCallback;
+import net.fabricmc.fabric.api.event.player.UseEntityCallback;
 import net.fabricmc.fabric.api.event.player.UseItemCallback;
 import net.fabricmc.fabric.api.object.builder.v1.entity.FabricDefaultAttributeRegistry;
 import net.minecraft.world.InteractionResult;
@@ -12,6 +14,9 @@ import net.minecraft.world.entity.Entity;
 import net.minecraft.world.entity.EntitySpawnReason;
 import net.minecraft.world.entity.EntityType;
 import net.minecraft.world.entity.EntityTypes;
+import net.minecraft.world.entity.player.Player;
+import net.minecraft.world.item.ItemStack;
+import net.minecraft.world.level.block.Block;
 import net.minecraft.world.phys.Vec3;
 
 import java.util.Random;
@@ -38,12 +43,19 @@ public class Basketball implements ModInitializer {
 
                 Vec3 shooting_movement = player.getLookAngle();
                 Random random = new Random();
-                shooting_movement.scale((random.nextDouble()+0.5) * ((player.isShiftKeyDown()) ? 20.0: 10.0));
-                shooting_movement.add(player.getKnownMovement());
+                double scale = 1.0d;
+                if (player.isCrouching()) {
+                    scale = 0.5d;
+                }
+                if (player.isJumping()) {
+                    scale *= (random.nextDouble(1.5d) + 0.7d);
+                }
+                shooting_movement = shooting_movement.scale(scale);
+                shooting_movement = shooting_movement.add(player.getKnownMovement());
 
                 basketball.setDeltaMovement(shooting_movement);
 
-                basketball.setPos(player.getEyePosition().add(0, -0.5, 0));
+                basketball.setPos(player.getEyePosition().add(0, -0.5, 0).add(player.getLookAngle()));
 
                 level.addFreshEntity(basketball);
 
@@ -52,5 +64,46 @@ public class Basketball implements ModInitializer {
 
             return InteractionResult.PASS;
         }));
+
+        AttackEntityCallback.EVENT.register(((player, level, interactionHand, entity, entityHitResult) -> {
+            if (entity instanceof Player) {
+                Player player_entity = (Player) entity;
+
+                if (player_entity.getActiveItem().getItem() == ModItems.BASKETBALL) {
+                    ItemStack basketball = player_entity.getActiveItem();
+                    player_entity.getActiveItem().setCount(0);
+
+                    if (player.getInventory().getFreeSlot() == -1) {
+                        Block.popResource(level, entity.getOnPos(), basketball);
+                    } else {
+                        player.addItem(basketball);
+                    }
+
+                    return InteractionResult.SUCCESS;
+
+                }
+
+            }
+
+            return InteractionResult.PASS;
+        }));
+
+        UseEntityCallback.EVENT.register(((player, level, interactionHand, entity, entityHitResult) -> {
+            if (entity.getType() == ModEntities.BASKETBALL) {
+                entity.discard();
+
+                ItemStack basketball = ModItems.BASKETBALL.getDefaultInstance();
+                if (player.getInventory().getFreeSlot() == -1) {
+                    Block.popResource(level, entity.getOnPos(), basketball);
+                } else {
+                    player.addItem(basketball);
+                }
+
+                return InteractionResult.SUCCESS;
+            }
+
+            return InteractionResult.PASS;
+        }));
+
     }
 }

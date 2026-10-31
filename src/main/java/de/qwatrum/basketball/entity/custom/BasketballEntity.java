@@ -34,10 +34,10 @@ public class BasketballEntity extends PathfinderMob {
                 .add(Attributes.SAFE_FALL_DISTANCE, 10000d)
                 .add(Attributes.TEMPT_RANGE, 0d)
                 .add(Attributes.FOLLOW_RANGE, 0d)
-                .add(Attributes.BOUNCINESS, 2d)
-                .add(Attributes.FRICTION_MODIFIER, 0d)
+                .add(Attributes.BOUNCINESS, 0.7d)
+                .add(Attributes.FRICTION_MODIFIER, 0.02d)
                 .add(Attributes.SCALE, 0.32d)
-                .add(Attributes.AIR_DRAG_MODIFIER, 0d)
+                .add(Attributes.AIR_DRAG_MODIFIER, 0.002d)
                 .add(Attributes.MAX_ABSORPTION, 100d);
     }
 }
