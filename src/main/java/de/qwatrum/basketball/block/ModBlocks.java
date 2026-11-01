@@ -1,6 +1,7 @@
 package de.qwatrum.basketball.block;
 
 import de.qwatrum.basketball.Basketball;
+import de.qwatrum.basketball.block.custom.BackboardBlock;
 import de.qwatrum.basketball.block.custom.RimBlock;
 import net.minecraft.core.Registry;
 import net.minecraft.core.registries.BuiltInRegistries;
@@ -20,6 +21,11 @@ public class ModBlocks {
     public static final Block RIM_BLOCK = registerBlock("rim_block", properties -> new RimBlock(properties
             .strength(2f)
     ));
+
+    public static final Block BACKBOARD_BLOCK = registerBlock("backboard_block", properties -> new BackboardBlock(properties
+            .strength(2f)
+    ));
+
 
 
     public static void registerModBlocks() {

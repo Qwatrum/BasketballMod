@@ -19,6 +19,7 @@ public class ModModelProvider extends FabricModelProvider {
     public void generateBlockStateModels(BlockModelGenerators blockModelGenerators) {
 
         blockModelGenerators.createNonTemplateModelBlock(ModBlocks.RIM_BLOCK);
+        blockModelGenerators.createNonTemplateModelBlock(ModBlocks.BACKBOARD_BLOCK);
 
     }
 

@@ -2,5 +2,6 @@
 
   "item.basketball.basketball": "Basketball",
   "block.basketball.rim_block": "Rim",
+  "block.basketball.backboard_block": "Backboard",
   "entity.basketball.basketball": "Basketball"
 }
