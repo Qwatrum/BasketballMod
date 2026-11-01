@@ -1,5 +1,6 @@
 package de.qwatrum.basketball;
 
+import de.qwatrum.basketball.block.ModBlocks;
 import de.qwatrum.basketball.entity.ModEntities;
 import de.qwatrum.basketball.entity.custom.BasketballEntity;
 import de.qwatrum.basketball.item.ModItems;
@@ -28,6 +29,7 @@ public class Basketball implements ModInitializer {
     @Override
     public void onInitialize() {
 
+        ModBlocks.registerModBlocks();
         ModItems.registerModItems();
         ModEntities.registerModEntities();
 
