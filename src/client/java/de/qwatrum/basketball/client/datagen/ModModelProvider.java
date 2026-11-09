@@ -20,6 +20,7 @@ public class ModModelProvider extends FabricModelProvider {
 
         blockModelGenerators.createNonTemplateModelBlock(ModBlocks.RIM_BLOCK);
         blockModelGenerators.createNonTemplateModelBlock(ModBlocks.BACKBOARD_BLOCK);
+        blockModelGenerators.createNonTemplateModelBlock(ModBlocks.NET_BLOCK);
 
     }
 
