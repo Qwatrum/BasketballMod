@@ -3,5 +3,7 @@
   "item.basketball.basketball": "Basketball",
   "block.basketball.rim_block": "Rim",
   "block.basketball.backboard_block": "Backboard",
-  "entity.basketball.basketball": "Basketball"
+  "block.basketball.net_block": "Net",
+  "entity.basketball.basketball": "Basketball",
+  "creativemodetab.basketball.basketball_items": "Basketball Items"
 }

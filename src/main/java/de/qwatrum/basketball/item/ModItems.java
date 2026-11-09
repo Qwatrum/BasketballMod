@@ -30,8 +30,10 @@ public class ModItems {
     }
     public static void registerModItems() {
 
+        /*
         CreativeModeTabEvents.modifyOutputEvent(CreativeModeTabs.TOOLS_AND_UTILITIES).register(output -> {
             output.accept(BASKETBALL);
         });
+         */
     }
 }
