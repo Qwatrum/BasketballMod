@@ -22,6 +22,8 @@ public class ModModelProvider extends FabricModelProvider {
         blockModelGenerators.createNonTemplateModelBlock(ModBlocks.BACKBOARD_BLOCK);
         blockModelGenerators.createNonTemplateModelBlock(ModBlocks.NET_BLOCK);
 
+        blockModelGenerators.createTrivialCube(ModBlocks.FLOOR_BLOCK);
+
     }
 
     @Override

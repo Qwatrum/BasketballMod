@@ -66,6 +66,13 @@ public class ModRecipeProvider extends FabricRecipeProvider {
                         .unlockedBy(getHasName(Items.CONCRETE.white()), has(Items.CONCRETE.white()))
                         .group("basketball")
                         .save(output);
+                shaped(RecipeCategory.MISC, ModBlocks.FLOOR_BLOCK, 4)
+                        .pattern("bb")
+                        .pattern("bb")
+                        .define('b', Blocks.BIRCH_PLANKS)
+                        .unlockedBy(getHasName(Blocks.BIRCH_PLANKS), has(Blocks.BIRCH_PLANKS))
+                        .group("basketball")
+                        .save(output);
             }
         };
     }

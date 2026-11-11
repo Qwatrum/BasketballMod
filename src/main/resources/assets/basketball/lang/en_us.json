@@ -4,6 +4,7 @@
   "block.basketball.rim_block": "Rim",
   "block.basketball.backboard_block": "Backboard",
   "block.basketball.net_block": "Net",
+  "block.basketball.floor_block": "Court",
   "entity.basketball.basketball": "Basketball",
   "creativemodetab.basketball.basketball_items": "Basketball Items"
 }

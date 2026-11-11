@@ -12,6 +12,7 @@ import net.minecraft.resources.ResourceKey;
 import net.minecraft.world.item.BlockItem;
 import net.minecraft.world.item.Item;
 import net.minecraft.world.level.block.Block;
+import net.minecraft.world.level.block.SoundType;
 import net.minecraft.world.level.block.state.BlockBehaviour;
 
 import java.awt.*;
@@ -29,6 +30,13 @@ public class ModBlocks {
 
     public static final Block NET_BLOCK = registerBlock("net_block", properties -> new NetBlock(properties
             .strength(2f)
+    ));
+
+    public static final Block FLOOR_BLOCK = registerBlock("floor_block", properties -> new Block(properties
+            .strength(3f)
+            .ignitedByLava()
+            .jumpFactor(1.1f)
+            .sound(SoundType.WOOD)
     ));
 
 

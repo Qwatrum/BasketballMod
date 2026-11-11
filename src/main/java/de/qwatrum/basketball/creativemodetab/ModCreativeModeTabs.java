@@ -22,6 +22,7 @@ public class ModCreativeModeTabs {
                         output.accept(ModBlocks.RIM_BLOCK);
                         output.accept(ModBlocks.NET_BLOCK);
                         output.accept(ModBlocks.BACKBOARD_BLOCK);
+                        output.accept(ModBlocks.FLOOR_BLOCK);
                     })
                     .build()
 
