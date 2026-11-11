@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "group": "basketball",
+  "key": {
+    "b": "minecraft:black_concrete",
+    "w": "minecraft:white_concrete"
+  },
+  "pattern": [
+    "www",
+    "www",
+    "wbw"
+  ],
+  "result": {
+    "count": 9,
+    "id": "basketball:backboard_block"
+  }
+}

@@ -1,6 +1,7 @@
 package de.qwatrum.basketball.client;
 
 import de.qwatrum.basketball.client.datagen.ModModelProvider;
+import de.qwatrum.basketball.client.datagen.ModRecipeProvider;
 import net.fabricmc.fabric.api.datagen.v1.DataGeneratorEntrypoint;
 import net.fabricmc.fabric.api.datagen.v1.FabricDataGenerator;
 
@@ -11,5 +12,7 @@ public class BasketballDataGenerator implements DataGeneratorEntrypoint {
         var pack = fabricDataGenerator.createPack();
 
         pack.addProvider(ModModelProvider::new);
+
+        pack.addProvider(ModRecipeProvider::new);
     }
 }

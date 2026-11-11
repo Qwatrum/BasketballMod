@@ -1,0 +1,77 @@
+package de.qwatrum.basketball.client.datagen;
+
+import de.qwatrum.basketball.Basketball;
+import de.qwatrum.basketball.block.ModBlocks;
+import de.qwatrum.basketball.item.ModItems;
+import net.fabricmc.fabric.api.datagen.v1.FabricPackOutput;
+import net.fabricmc.fabric.api.datagen.v1.provider.FabricRecipeProvider;
+import net.minecraft.advancements.Advancement;
+import net.minecraft.core.HolderLookup;
+import net.minecraft.core.Registry;
+import net.minecraft.core.registries.Registries;
+import net.minecraft.data.recipes.RecipeCategory;
+import net.minecraft.data.recipes.RecipeOutput;
+import net.minecraft.data.recipes.RecipeProvider;
+import net.minecraft.data.worldgen.BootstrapContext;
+import net.minecraft.resources.Identifier;
+import net.minecraft.world.item.Item;
+import net.minecraft.world.item.Items;
+import net.minecraft.world.item.crafting.Recipe;
+import net.minecraft.world.level.block.Blocks;
+
+import java.util.concurrent.CompletableFuture;
+
+public class ModRecipeProvider extends FabricRecipeProvider {
+    public ModRecipeProvider(FabricPackOutput output, CompletableFuture<HolderLookup.Provider> registriesFuture) {
+        super(output, registriesFuture);
+    }
+
+    @Override
+    protected RecipeProvider createRecipeProvider(HolderLookup.Provider provider, BootstrapContext<Recipe<?>> bootstrapContext, BootstrapContext<Advancement> bootstrapContext1) {
+        return new RecipeProvider(bootstrapContext, bootstrapContext1) {
+            @Override
+            public void buildRecipes() {
+
+                shaped(RecipeCategory.MISC, ModBlocks.NET_BLOCK)
+                        .pattern("sss")
+                        .pattern("sss")
+                        .pattern("sss")
+                        .define('s', Items.STRING)
+                        .unlockedBy(getHasName(Items.STRING), has(Items.STRING))
+                        .group("basketball")
+                        .save(output);
+                shaped(RecipeCategory.MISC, ModItems.BASKETBALL)
+                        .pattern(" # ")
+                        .pattern("# #")
+                        .pattern(" # ")
+                        .define('#', Items.LEATHER)
+                        .unlockedBy(getHasName(Items.LEATHER), has(Items.LEATHER))
+                        .group("basketball")
+                        .save(output);
+                shaped(RecipeCategory.MISC, ModBlocks.RIM_BLOCK)
+                        .pattern(" # ")
+                        .pattern("#R#")
+                        .pattern(" # ")
+                        .define('#', Items.IRON_INGOT)
+                        .define('R', Items.DYE.red())
+                        .unlockedBy(getHasName(Items.IRON_INGOT), has(Items.IRON_INGOT))
+                        .group("basketball")
+                        .save(output);
+                shaped(RecipeCategory.MISC, ModBlocks.BACKBOARD_BLOCK, 9)
+                        .pattern("www")
+                        .pattern("www")
+                        .pattern("wbw")
+                        .define('w', Blocks.CONCRETE.white())
+                        .define('b', Blocks.CONCRETE.black())
+                        .unlockedBy(getHasName(Items.CONCRETE.white()), has(Items.CONCRETE.white()))
+                        .group("basketball")
+                        .save(output);
+            }
+        };
+    }
+
+    @Override
+    public String getName() {
+        return "Basketball Recipes";
+    }
+}
