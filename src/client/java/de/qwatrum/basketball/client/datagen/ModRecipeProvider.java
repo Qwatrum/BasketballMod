@@ -16,6 +16,7 @@ import net.minecraft.data.worldgen.BootstrapContext;
 import net.minecraft.resources.Identifier;
 import net.minecraft.world.item.Item;
 import net.minecraft.world.item.Items;
+import net.minecraft.world.item.crafting.CraftingRecipe;
 import net.minecraft.world.item.crafting.Recipe;
 import net.minecraft.world.level.block.Blocks;
 
@@ -71,6 +72,12 @@ public class ModRecipeProvider extends FabricRecipeProvider {
                         .pattern("bb")
                         .define('b', Blocks.BIRCH_PLANKS)
                         .unlockedBy(getHasName(Blocks.BIRCH_PLANKS), has(Blocks.BIRCH_PLANKS))
+                        .group("basketball")
+                        .save(output);
+                shapeless(RecipeCategory.MISC, ModItems.CRAFTORADE, 1)
+                        .requires(Items.GLASS_BOTTLE)
+                        .requires(Items.SUGAR)
+                        .unlockedBy(getHasName(Items.GLASS_BOTTLE), has(Items.GLASS_BOTTLE))
                         .group("basketball")
                         .save(output);
             }

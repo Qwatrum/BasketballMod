@@ -30,6 +30,7 @@ public class ModModelProvider extends FabricModelProvider {
     public void generateItemModels(ItemModelGenerators itemModelGenerators) {
 
         itemModelGenerators.declareCustomModelItem(ModItems.BASKETBALL);
+        itemModelGenerators.declareCustomModelItem(ModItems.CRAFTORADE);
 
     }
 }

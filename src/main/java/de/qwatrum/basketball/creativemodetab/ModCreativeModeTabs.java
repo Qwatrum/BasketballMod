@@ -19,6 +19,7 @@ public class ModCreativeModeTabs {
                     .title(Component.translatable("creativemodetab.basketball.basketball_items"))
                     .displayItems((parameters, output) -> {
                         output.accept(ModItems.BASKETBALL);
+                        output.accept(ModItems.CRAFTORADE);
                         output.accept(ModBlocks.RIM_BLOCK);
                         output.accept(ModBlocks.NET_BLOCK);
                         output.accept(ModBlocks.BACKBOARD_BLOCK);
