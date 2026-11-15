@@ -1,21 +1,19 @@
 package de.qwatrum.basketball;
 
 import de.qwatrum.basketball.block.ModBlocks;
+import de.qwatrum.basketball.bossbar.ModStatusBar;
 import de.qwatrum.basketball.creativemodetab.ModCreativeModeTabs;
 import de.qwatrum.basketball.entity.ModEntities;
 import de.qwatrum.basketball.entity.custom.BasketballEntity;
 import de.qwatrum.basketball.item.ModItems;
+import de.qwatrum.basketball.networking.ModPackets;
 import net.fabricmc.api.ModInitializer;
 import net.fabricmc.fabric.api.event.player.AttackEntityCallback;
-import net.fabricmc.fabric.api.event.player.UseBlockCallback;
 import net.fabricmc.fabric.api.event.player.UseEntityCallback;
 import net.fabricmc.fabric.api.event.player.UseItemCallback;
 import net.fabricmc.fabric.api.object.builder.v1.entity.FabricDefaultAttributeRegistry;
 import net.minecraft.world.InteractionResult;
-import net.minecraft.world.entity.Entity;
 import net.minecraft.world.entity.EntitySpawnReason;
-import net.minecraft.world.entity.EntityType;
-import net.minecraft.world.entity.EntityTypes;
 import net.minecraft.world.entity.player.Player;
 import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.level.block.Block;
@@ -34,6 +32,8 @@ public class Basketball implements ModInitializer {
         ModBlocks.registerModBlocks();
         ModItems.registerModItems();
         ModEntities.registerModEntities();
+        ModPackets.registerPackets();
+        ModStatusBar.register();
 
         FabricDefaultAttributeRegistry.register(ModEntities.BASKETBALL, BasketballEntity.createAttributes());
 

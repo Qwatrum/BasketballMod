@@ -7,5 +7,6 @@
   "block.basketball.net_block": "Net",
   "block.basketball.floor_block": "Court",
   "entity.basketball.basketball": "Basketball",
-  "creativemodetab.basketball.basketball_items": "Basketball Items"
+  "creativemodetab.basketball.basketball_items": "Basketball Items",
+  "key.basketball.shot_key": "Shooting Key"
 }
