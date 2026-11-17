@@ -12,10 +12,13 @@ import net.fabricmc.fabric.api.event.player.AttackEntityCallback;
 import net.fabricmc.fabric.api.event.player.UseEntityCallback;
 import net.fabricmc.fabric.api.event.player.UseItemCallback;
 import net.fabricmc.fabric.api.object.builder.v1.entity.FabricDefaultAttributeRegistry;
+import net.minecraft.sounds.SoundEvents;
+import net.minecraft.sounds.SoundSource;
 import net.minecraft.world.InteractionResult;
 import net.minecraft.world.entity.EntitySpawnReason;
 import net.minecraft.world.entity.player.Player;
 import net.minecraft.world.item.ItemStack;
+import net.minecraft.world.level.block.BellBlock;
 import net.minecraft.world.level.block.Block;
 import net.minecraft.world.phys.Vec3;
 
@@ -63,6 +66,9 @@ public class Basketball implements ModInitializer {
 
                 level.addFreshEntity(basketball);
 
+                return InteractionResult.SUCCESS;
+            } else if (player.getActiveItem().getItem() == ModItems.WHISTLE) {
+                player.level().playLocalSound(player.getOnPos().above(), SoundEvents.BELL_BLOCK, SoundSource.PLAYERS, 2.0f, 1.0f, true);
                 return InteractionResult.SUCCESS;
             }
 

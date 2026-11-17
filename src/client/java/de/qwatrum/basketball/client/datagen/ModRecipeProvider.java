@@ -80,6 +80,12 @@ public class ModRecipeProvider extends FabricRecipeProvider {
                         .unlockedBy(getHasName(Items.GLASS_BOTTLE), has(Items.GLASS_BOTTLE))
                         .group("basketball")
                         .save(output);
+                shapeless(RecipeCategory.MISC, ModItems.WHISTLE, 1)
+                        .requires(Items.GOAT_HORN)
+                        .requires(Items.DYE.black())
+                        .unlockedBy(getHasName(Items.GOAT_HORN), has(Items.GOAT_HORN))
+                        .group("basketball")
+                        .save(output);
             }
         };
     }

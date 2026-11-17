@@ -29,6 +29,11 @@ public class ModItems {
                     .stacksTo(1)
             ));
 
+    public static final Item WHISTLE = registerItem("whistle", properties ->
+            new Item(properties
+                    .stacksTo(1)
+            ));
+
     private static Item registerItem(String name, Function<Item.Properties, Item> function) {
         return Registry.register(BuiltInRegistries.ITEM, Identifier.fromNamespaceAndPath(Basketball.MOD_ID, name), function.apply(new Item.Properties().setId(ResourceKey.create(Registries.ITEM, Identifier.fromNamespaceAndPath(Basketball.MOD_ID, name)))));
     }

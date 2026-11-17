@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "group": "basketball",
+  "ingredients": [
+    "minecraft:goat_horn",
+    "minecraft:black_dye"
+  ],
+  "result": {
+    "id": "basketball:whistle"
+  }
+}

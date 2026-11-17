@@ -20,6 +20,7 @@ public class ModCreativeModeTabs {
                     .displayItems((parameters, output) -> {
                         output.accept(ModItems.BASKETBALL);
                         output.accept(ModItems.CRAFTORADE);
+                        output.accept(ModItems.WHISTLE);
                         output.accept(ModBlocks.RIM_BLOCK);
                         output.accept(ModBlocks.NET_BLOCK);
                         output.accept(ModBlocks.BACKBOARD_BLOCK);
