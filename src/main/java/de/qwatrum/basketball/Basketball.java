@@ -7,6 +7,7 @@ import de.qwatrum.basketball.entity.ModEntities;
 import de.qwatrum.basketball.entity.custom.BasketballEntity;
 import de.qwatrum.basketball.item.ModItems;
 import de.qwatrum.basketball.networking.ModPackets;
+import de.qwatrum.basketball.sound.ModSounds;
 import net.fabricmc.api.ModInitializer;
 import net.fabricmc.fabric.api.event.player.AttackEntityCallback;
 import net.fabricmc.fabric.api.event.player.UseEntityCallback;
@@ -37,6 +38,7 @@ public class Basketball implements ModInitializer {
         ModEntities.registerModEntities();
         ModPackets.registerPackets();
         ModStatusBar.register();
+        ModSounds.registerSounds();
 
         FabricDefaultAttributeRegistry.register(ModEntities.BASKETBALL, BasketballEntity.createAttributes());
 
@@ -68,7 +70,7 @@ public class Basketball implements ModInitializer {
 
                 return InteractionResult.SUCCESS;
             } else if (player.getActiveItem().getItem() == ModItems.WHISTLE) {
-                player.level().playLocalSound(player.getOnPos().above(), SoundEvents.BELL_BLOCK, SoundSource.PLAYERS, 2.0f, 1.0f, true);
+                player.level().playLocalSound(player.getOnPos().above(), ModSounds.WHISTLE_BLOW, SoundSource.PLAYERS, 2.0f, 1.0f, true);
                 return InteractionResult.SUCCESS;
             }
 
