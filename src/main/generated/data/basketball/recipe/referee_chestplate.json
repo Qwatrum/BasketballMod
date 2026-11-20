@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "group": "basketball",
+  "key": {
+    "b": "minecraft:black_wool",
+    "w": "minecraft:white_wool"
+  },
+  "pattern": [
+    "w w",
+    "wbw",
+    "wbw"
+  ],
+  "result": {
+    "id": "basketball:referee_chestplate"
+  }
+}

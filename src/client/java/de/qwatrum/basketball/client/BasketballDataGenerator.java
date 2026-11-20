@@ -1,8 +1,6 @@
 package de.qwatrum.basketball.client;
 
-import de.qwatrum.basketball.client.datagen.ModModelProvider;
-import de.qwatrum.basketball.client.datagen.ModRecipeProvider;
-import de.qwatrum.basketball.client.datagen.ModSoundsProvider;
+import de.qwatrum.basketball.client.datagen.*;
 import net.fabricmc.fabric.api.datagen.v1.DataGeneratorEntrypoint;
 import net.fabricmc.fabric.api.datagen.v1.FabricDataGenerator;
 
@@ -17,5 +15,9 @@ public class BasketballDataGenerator implements DataGeneratorEntrypoint {
         pack.addProvider(ModRecipeProvider::new);
 
         pack.addProvider(ModSoundsProvider::new);
+
+        pack.addProvider(ModEquipementAssetProvider::new);
+
+        pack.addProvider(ModItemTagsProvider::new);
     }
 }

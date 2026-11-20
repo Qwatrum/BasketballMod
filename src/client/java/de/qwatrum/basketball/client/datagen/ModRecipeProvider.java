@@ -86,6 +86,30 @@ public class ModRecipeProvider extends FabricRecipeProvider {
                         .unlockedBy(getHasName(Items.GOAT_HORN), has(Items.GOAT_HORN))
                         .group("basketball")
                         .save(output);
+                shaped(RecipeCategory.MISC, ModItems.REFEREE_CHESTPLATE, 1)
+                        .pattern("w w")
+                        .pattern("wbw")
+                        .pattern("wbw")
+                        .define('w', Blocks.WOOL.white())
+                        .define('b', Blocks.WOOL.black())
+                        .unlockedBy(getHasName(Items.WOOL.white()), has(Blocks.WOOL.white()))
+                        .group("basketball")
+                        .save(output);
+                shaped(RecipeCategory.MISC, ModItems.REFEREE_LEGGINGS, 1)
+                        .pattern("bbb")
+                        .pattern("b b")
+                        .pattern("b b")
+                        .define('b', Blocks.WOOL.black())
+                        .unlockedBy(getHasName(Items.WOOL.black()), has(Blocks.WOOL.black()))
+                        .group("basketball")
+                        .save(output);
+                shaped(RecipeCategory.MISC, ModItems.REFEREE_BOOTS, 1)
+                        .pattern("b b")
+                        .pattern("b b")
+                        .define('b', Blocks.WOOL.black())
+                        .unlockedBy(getHasName(Items.WOOL.black()), has(Blocks.WOOL.black()))
+                        .group("basketball")
+                        .save(output);
             }
         };
     }

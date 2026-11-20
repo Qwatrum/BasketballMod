@@ -1,0 +1,19 @@
+{
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "basketball:basketball"
+      }
+    ],
+    "humanoid_baby": [
+      {
+        "texture": "basketball:basketball"
+      }
+    ],
+    "humanoid_leggings": [
+      {
+        "texture": "basketball:basketball"
+      }
+    ]
+  }
+}

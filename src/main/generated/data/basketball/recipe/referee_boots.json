@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "group": "basketball",
+  "key": {
+    "b": "minecraft:black_wool"
+  },
+  "pattern": [
+    "b b",
+    "b b"
+  ],
+  "result": {
+    "id": "basketball:referee_boots"
+  }
+}

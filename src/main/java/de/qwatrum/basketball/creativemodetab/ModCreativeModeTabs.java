@@ -21,6 +21,9 @@ public class ModCreativeModeTabs {
                         output.accept(ModItems.BASKETBALL);
                         output.accept(ModItems.CRAFTORADE);
                         output.accept(ModItems.WHISTLE);
+                        output.accept(ModItems.REFEREE_CHESTPLATE);
+                        output.accept(ModItems.REFEREE_LEGGINGS);
+                        output.accept(ModItems.REFEREE_BOOTS);
                         output.accept(ModBlocks.RIM_BLOCK);
                         output.accept(ModBlocks.NET_BLOCK);
                         output.accept(ModBlocks.BACKBOARD_BLOCK);

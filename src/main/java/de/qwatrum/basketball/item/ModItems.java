@@ -11,6 +11,7 @@ import net.minecraft.resources.Identifier;
 import net.minecraft.resources.ResourceKey;
 import net.minecraft.world.entity.EntityType;
 import net.minecraft.world.item.*;
+import net.minecraft.world.item.equipment.ArmorType;
 
 import java.util.function.Function;
 
@@ -29,9 +30,22 @@ public class ModItems {
                     .stacksTo(1)
             ));
 
-    public static final Item WHISTLE = registerItem("whistle", properties ->
-            new Item(properties
+    public static final Item WHISTLE = registerItem("whistle",
+            properties -> new Item(properties
                     .stacksTo(1)
+            ));
+
+    public static final Item REFEREE_CHESTPLATE = registerItem("referee_chestplate",
+            properties -> new Item(properties
+                    .humanoidArmor(ModArmorMaterials.BASKETBALL_ARMOR_MATERIAL, ArmorType.CHESTPLATE)
+            ));
+    public static final Item REFEREE_LEGGINGS = registerItem("referee_leggings",
+            properties -> new Item(properties
+                    .humanoidArmor(ModArmorMaterials.BASKETBALL_ARMOR_MATERIAL, ArmorType.LEGGINGS)
+            ));
+    public static final Item REFEREE_BOOTS = registerItem("referee_boots",
+            properties -> new Item(properties
+                    .humanoidArmor(ModArmorMaterials.BASKETBALL_ARMOR_MATERIAL, ArmorType.BOOTS)
             ));
 
     private static Item registerItem(String name, Function<Item.Properties, Item> function) {
