@@ -1,9 +1,7 @@
 package de.qwatrum.basketball.client;
 
+import de.qwatrum.basketball.client.entity.*;
 import de.qwatrum.basketball.entity.ModEntities;
-import de.qwatrum.basketball.client.entity.BasketballModel;
-import de.qwatrum.basketball.client.entity.BasketballRenderer;
-import de.qwatrum.basketball.client.entity.ModModelLayerLocations;
 import de.qwatrum.basketball.client.keymapping.ModKeyMappings;
 import de.qwatrum.basketball.networking.packet.TestPayloadC2S;
 import net.fabricmc.api.ClientModInitializer;
@@ -27,6 +25,8 @@ public class BasketballClient implements ClientModInitializer {
 
         ModelLayerRegistry.registerModelLayer(ModModelLayerLocations.BASKETBALL, BasketballModel::createBodyLayer);
         EntityRenderers.register(ModEntities.BASKETBALL, BasketballRenderer::new);
+        ModelLayerRegistry.registerModelLayer(ModModelLayerLocations.COACH, CoachModel::createBodyLayer);
+        EntityRenderers.register(ModEntities.COACH, CoachRenderer::new);
 
         ModKeyMappings.registerModKeyMappings();
 

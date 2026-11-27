@@ -8,4 +8,6 @@ public class ModModelLayerLocations {
 
     public static final ModelLayerLocation BASKETBALL =
             new ModelLayerLocation(Identifier.fromNamespaceAndPath(Basketball.MOD_ID, "basketball"), "main");
+    public static final ModelLayerLocation COACH =
+            new ModelLayerLocation(Identifier.fromNamespaceAndPath(Basketball.MOD_ID, "coach"), "main");
 }

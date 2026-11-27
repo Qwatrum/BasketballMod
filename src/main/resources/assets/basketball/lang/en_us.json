@@ -11,6 +11,7 @@
   "block.basketball.net_block": "Net",
   "block.basketball.floor_block": "Court",
   "entity.basketball.basketball": "Basketball",
+  "entity.basketball.coach": "Coach",
   "creativemodetab.basketball.basketball_items": "Basketball Items",
   "key.basketball.shot_key": "Shooting Key",
   "sounds.basketball.whistle_blow": "Whistle blowing"
