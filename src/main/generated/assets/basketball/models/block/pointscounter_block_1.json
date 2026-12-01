@@ -1,0 +1,8 @@
+{
+  "parent": "basketball:block/counter_base",
+  "textures": {
+    "display": "basketball:block/counter_digit_1",
+    "particle": "basketball:block/counter_side",
+    "side": "basketball:block/counter_side"
+  }
+}

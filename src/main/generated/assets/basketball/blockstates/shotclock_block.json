@@ -1,0 +1,379 @@
+{
+  "variants": {
+    "facing=east,time=0": {
+      "model": "basketball:block/shotclock_block_0",
+      "y": 90
+    },
+    "facing=east,time=1": {
+      "model": "basketball:block/shotclock_block_1",
+      "y": 90
+    },
+    "facing=east,time=10": {
+      "model": "basketball:block/shotclock_block_10",
+      "y": 90
+    },
+    "facing=east,time=11": {
+      "model": "basketball:block/shotclock_block_11",
+      "y": 90
+    },
+    "facing=east,time=12": {
+      "model": "basketball:block/shotclock_block_12",
+      "y": 90
+    },
+    "facing=east,time=13": {
+      "model": "basketball:block/shotclock_block_13",
+      "y": 90
+    },
+    "facing=east,time=14": {
+      "model": "basketball:block/shotclock_block_14",
+      "y": 90
+    },
+    "facing=east,time=15": {
+      "model": "basketball:block/shotclock_block_15",
+      "y": 90
+    },
+    "facing=east,time=16": {
+      "model": "basketball:block/shotclock_block_16",
+      "y": 90
+    },
+    "facing=east,time=17": {
+      "model": "basketball:block/shotclock_block_17",
+      "y": 90
+    },
+    "facing=east,time=18": {
+      "model": "basketball:block/shotclock_block_18",
+      "y": 90
+    },
+    "facing=east,time=19": {
+      "model": "basketball:block/shotclock_block_19",
+      "y": 90
+    },
+    "facing=east,time=2": {
+      "model": "basketball:block/shotclock_block_2",
+      "y": 90
+    },
+    "facing=east,time=20": {
+      "model": "basketball:block/shotclock_block_20",
+      "y": 90
+    },
+    "facing=east,time=21": {
+      "model": "basketball:block/shotclock_block_21",
+      "y": 90
+    },
+    "facing=east,time=22": {
+      "model": "basketball:block/shotclock_block_22",
+      "y": 90
+    },
+    "facing=east,time=23": {
+      "model": "basketball:block/shotclock_block_23",
+      "y": 90
+    },
+    "facing=east,time=24": {
+      "model": "basketball:block/shotclock_block_24",
+      "y": 90
+    },
+    "facing=east,time=3": {
+      "model": "basketball:block/shotclock_block_3",
+      "y": 90
+    },
+    "facing=east,time=4": {
+      "model": "basketball:block/shotclock_block_4",
+      "y": 90
+    },
+    "facing=east,time=5": {
+      "model": "basketball:block/shotclock_block_5",
+      "y": 90
+    },
+    "facing=east,time=6": {
+      "model": "basketball:block/shotclock_block_6",
+      "y": 90
+    },
+    "facing=east,time=7": {
+      "model": "basketball:block/shotclock_block_7",
+      "y": 90
+    },
+    "facing=east,time=8": {
+      "model": "basketball:block/shotclock_block_8",
+      "y": 90
+    },
+    "facing=east,time=9": {
+      "model": "basketball:block/shotclock_block_9",
+      "y": 90
+    },
+    "facing=north,time=0": {
+      "model": "basketball:block/shotclock_block_0"
+    },
+    "facing=north,time=1": {
+      "model": "basketball:block/shotclock_block_1"
+    },
+    "facing=north,time=10": {
+      "model": "basketball:block/shotclock_block_10"
+    },
+    "facing=north,time=11": {
+      "model": "basketball:block/shotclock_block_11"
+    },
+    "facing=north,time=12": {
+      "model": "basketball:block/shotclock_block_12"
+    },
+    "facing=north,time=13": {
+      "model": "basketball:block/shotclock_block_13"
+    },
+    "facing=north,time=14": {
+      "model": "basketball:block/shotclock_block_14"
+    },
+    "facing=north,time=15": {
+      "model": "basketball:block/shotclock_block_15"
+    },
+    "facing=north,time=16": {
+      "model": "basketball:block/shotclock_block_16"
+    },
+    "facing=north,time=17": {
+      "model": "basketball:block/shotclock_block_17"
+    },
+    "facing=north,time=18": {
+      "model": "basketball:block/shotclock_block_18"
+    },
+    "facing=north,time=19": {
+      "model": "basketball:block/shotclock_block_19"
+    },
+    "facing=north,time=2": {
+      "model": "basketball:block/shotclock_block_2"
+    },
+    "facing=north,time=20": {
+      "model": "basketball:block/shotclock_block_20"
+    },
+    "facing=north,time=21": {
+      "model": "basketball:block/shotclock_block_21"
+    },
+    "facing=north,time=22": {
+      "model": "basketball:block/shotclock_block_22"
+    },
+    "facing=north,time=23": {
+      "model": "basketball:block/shotclock_block_23"
+    },
+    "facing=north,time=24": {
+      "model": "basketball:block/shotclock_block_24"
+    },
+    "facing=north,time=3": {
+      "model": "basketball:block/shotclock_block_3"
+    },
+    "facing=north,time=4": {
+      "model": "basketball:block/shotclock_block_4"
+    },
+    "facing=north,time=5": {
+      "model": "basketball:block/shotclock_block_5"
+    },
+    "facing=north,time=6": {
+      "model": "basketball:block/shotclock_block_6"
+    },
+    "facing=north,time=7": {
+      "model": "basketball:block/shotclock_block_7"
+    },
+    "facing=north,time=8": {
+      "model": "basketball:block/shotclock_block_8"
+    },
+    "facing=north,time=9": {
+      "model": "basketball:block/shotclock_block_9"
+    },
+    "facing=south,time=0": {
+      "model": "basketball:block/shotclock_block_0",
+      "y": 180
+    },
+    "facing=south,time=1": {
+      "model": "basketball:block/shotclock_block_1",
+      "y": 180
+    },
+    "facing=south,time=10": {
+      "model": "basketball:block/shotclock_block_10",
+      "y": 180
+    },
+    "facing=south,time=11": {
+      "model": "basketball:block/shotclock_block_11",
+      "y": 180
+    },
+    "facing=south,time=12": {
+      "model": "basketball:block/shotclock_block_12",
+      "y": 180
+    },
+    "facing=south,time=13": {
+      "model": "basketball:block/shotclock_block_13",
+      "y": 180
+    },
+    "facing=south,time=14": {
+      "model": "basketball:block/shotclock_block_14",
+      "y": 180
+    },
+    "facing=south,time=15": {
+      "model": "basketball:block/shotclock_block_15",
+      "y": 180
+    },
+    "facing=south,time=16": {
+      "model": "basketball:block/shotclock_block_16",
+      "y": 180
+    },
+    "facing=south,time=17": {
+      "model": "basketball:block/shotclock_block_17",
+      "y": 180
+    },
+    "facing=south,time=18": {
+      "model": "basketball:block/shotclock_block_18",
+      "y": 180
+    },
+    "facing=south,time=19": {
+      "model": "basketball:block/shotclock_block_19",
+      "y": 180
+    },
+    "facing=south,time=2": {
+      "model": "basketball:block/shotclock_block_2",
+      "y": 180
+    },
+    "facing=south,time=20": {
+      "model": "basketball:block/shotclock_block_20",
+      "y": 180
+    },
+    "facing=south,time=21": {
+      "model": "basketball:block/shotclock_block_21",
+      "y": 180
+    },
+    "facing=south,time=22": {
+      "model": "basketball:block/shotclock_block_22",
+      "y": 180
+    },
+    "facing=south,time=23": {
+      "model": "basketball:block/shotclock_block_23",
+      "y": 180
+    },
+    "facing=south,time=24": {
+      "model": "basketball:block/shotclock_block_24",
+      "y": 180
+    },
+    "facing=south,time=3": {
+      "model": "basketball:block/shotclock_block_3",
+      "y": 180
+    },
+    "facing=south,time=4": {
+      "model": "basketball:block/shotclock_block_4",
+      "y": 180
+    },
+    "facing=south,time=5": {
+      "model": "basketball:block/shotclock_block_5",
+      "y": 180
+    },
+    "facing=south,time=6": {
+      "model": "basketball:block/shotclock_block_6",
+      "y": 180
+    },
+    "facing=south,time=7": {
+      "model": "basketball:block/shotclock_block_7",
+      "y": 180
+    },
+    "facing=south,time=8": {
+      "model": "basketball:block/shotclock_block_8",
+      "y": 180
+    },
+    "facing=south,time=9": {
+      "model": "basketball:block/shotclock_block_9",
+      "y": 180
+    },
+    "facing=west,time=0": {
+      "model": "basketball:block/shotclock_block_0",
+      "y": 270
+    },
+    "facing=west,time=1": {
+      "model": "basketball:block/shotclock_block_1",
+      "y": 270
+    },
+    "facing=west,time=10": {
+      "model": "basketball:block/shotclock_block_10",
+      "y": 270
+    },
+    "facing=west,time=11": {
+      "model": "basketball:block/shotclock_block_11",
+      "y": 270
+    },
+    "facing=west,time=12": {
+      "model": "basketball:block/shotclock_block_12",
+      "y": 270
+    },
+    "facing=west,time=13": {
+      "model": "basketball:block/shotclock_block_13",
+      "y": 270
+    },
+    "facing=west,time=14": {
+      "model": "basketball:block/shotclock_block_14",
+      "y": 270
+    },
+    "facing=west,time=15": {
+      "model": "basketball:block/shotclock_block_15",
+      "y": 270
+    },
+    "facing=west,time=16": {
+      "model": "basketball:block/shotclock_block_16",
+      "y": 270
+    },
+    "facing=west,time=17": {
+      "model": "basketball:block/shotclock_block_17",
+      "y": 270
+    },
+    "facing=west,time=18": {
+      "model": "basketball:block/shotclock_block_18",
+      "y": 270
+    },
+    "facing=west,time=19": {
+      "model": "basketball:block/shotclock_block_19",
+      "y": 270
+    },
+    "facing=west,time=2": {
+      "model": "basketball:block/shotclock_block_2",
+      "y": 270
+    },
+    "facing=west,time=20": {
+      "model": "basketball:block/shotclock_block_20",
+      "y": 270
+    },
+    "facing=west,time=21": {
+      "model": "basketball:block/shotclock_block_21",
+      "y": 270
+    },
+    "facing=west,time=22": {
+      "model": "basketball:block/shotclock_block_22",
+      "y": 270
+    },
+    "facing=west,time=23": {
+      "model": "basketball:block/shotclock_block_23",
+      "y": 270
+    },
+    "facing=west,time=24": {
+      "model": "basketball:block/shotclock_block_24",
+      "y": 270
+    },
+    "facing=west,time=3": {
+      "model": "basketball:block/shotclock_block_3",
+      "y": 270
+    },
+    "facing=west,time=4": {
+      "model": "basketball:block/shotclock_block_4",
+      "y": 270
+    },
+    "facing=west,time=5": {
+      "model": "basketball:block/shotclock_block_5",
+      "y": 270
+    },
+    "facing=west,time=6": {
+      "model": "basketball:block/shotclock_block_6",
+      "y": 270
+    },
+    "facing=west,time=7": {
+      "model": "basketball:block/shotclock_block_7",
+      "y": 270
+    },
+    "facing=west,time=8": {
+      "model": "basketball:block/shotclock_block_8",
+      "y": 270
+    },
+    "facing=west,time=9": {
+      "model": "basketball:block/shotclock_block_9",
+      "y": 270
+    }
+  }
+}

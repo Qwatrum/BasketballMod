@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "group": "basketball",
+  "key": {
+    "b": "minecraft:black_concrete",
+    "g": "minecraft:green_dye",
+    "i": "minecraft:iron_ingot",
+    "r": "minecraft:redstone"
+  },
+  "pattern": [
+    " g ",
+    "brb",
+    "bib"
+  ],
+  "result": {
+    "count": 4,
+    "id": "basketball:gameclock_block"
+  }
+}

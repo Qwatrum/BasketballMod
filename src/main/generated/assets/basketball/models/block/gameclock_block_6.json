@@ -1,0 +1,8 @@
+{
+  "parent": "basketball:block/gameclock_base",
+  "textures": {
+    "display": "basketball:block/gameclock_digit_6",
+    "particle": "basketball:block/gameclock_side",
+    "side": "basketball:block/gameclock_side"
+  }
+}

@@ -1,9 +1,7 @@
 package de.qwatrum.basketball.block;
 
 import de.qwatrum.basketball.Basketball;
-import de.qwatrum.basketball.block.custom.BackboardBlock;
-import de.qwatrum.basketball.block.custom.NetBlock;
-import de.qwatrum.basketball.block.custom.RimBlock;
+import de.qwatrum.basketball.block.custom.*;
 import net.minecraft.core.Registry;
 import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.core.registries.Registries;
@@ -40,6 +38,17 @@ public class ModBlocks {
     ));
 
 
+    public static final Block POINTS_COUNTER_BLOCK = registerBlock("pointscounter_block", properties -> new PointsCounterBlock(properties
+            .strength(2f)
+    ));
+
+    public static final Block SHOTCLOCK_BLOCK = registerBlock("shotclock_block", properties -> new ShotclockBlock(properties
+            .strength(2f)
+    ));
+
+    public static final Block GAMECLOCK_BLOCK = registerBlock("gameclock_block", properties -> new GameclockBlock(properties
+            .strength(2f)
+    ));
 
     public static void registerModBlocks() {
 

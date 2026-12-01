@@ -110,6 +110,38 @@ public class ModRecipeProvider extends FabricRecipeProvider {
                         .unlockedBy(getHasName(Items.WOOL.black()), has(Blocks.WOOL.black()))
                         .group("basketball")
                         .save(output);
+                shaped(RecipeCategory.MISC, ModBlocks.POINTS_COUNTER_BLOCK, 6)
+                        .pattern("bib")
+                        .pattern("brb")
+                        .pattern("bib")
+                        .define('b', Blocks.CONCRETE.black())
+                        .define('r', Items.REDSTONE)
+                        .define('i', Items.IRON_INGOT)
+                        .unlockedBy(getHasName(Items.CONCRETE.black()), has(Blocks.CONCRETE.black()))
+                        .group("basketball")
+                        .save(output);
+                shaped(RecipeCategory.MISC, ModBlocks.SHOTCLOCK_BLOCK, 2)
+                        .pattern(" g ")
+                        .pattern("brb")
+                        .pattern(" i ")
+                        .define('b', Blocks.CONCRETE.black())
+                        .define('r', Items.REDSTONE)
+                        .define('i', Items.IRON_INGOT)
+                        .define('g', Items.DYE.green())
+                        .unlockedBy(getHasName(Items.CONCRETE.black()), has(Blocks.CONCRETE.black()))
+                        .group("basketball")
+                        .save(output);
+                shaped(RecipeCategory.MISC, ModBlocks.GAMECLOCK_BLOCK, 4)
+                        .pattern(" g ")
+                        .pattern("brb")
+                        .pattern("bib")
+                        .define('b', Blocks.CONCRETE.black())
+                        .define('r', Items.REDSTONE)
+                        .define('i', Items.IRON_INGOT)
+                        .define('g', Items.DYE.green())
+                        .unlockedBy(getHasName(Items.CONCRETE.black()), has(Blocks.CONCRETE.black()))
+                        .group("basketball")
+                        .save(output);
             }
         };
     }

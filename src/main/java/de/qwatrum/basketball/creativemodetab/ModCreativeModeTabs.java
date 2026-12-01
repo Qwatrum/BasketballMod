@@ -28,6 +28,9 @@ public class ModCreativeModeTabs {
                         output.accept(ModBlocks.NET_BLOCK);
                         output.accept(ModBlocks.BACKBOARD_BLOCK);
                         output.accept(ModBlocks.FLOOR_BLOCK);
+                        output.accept(ModBlocks.POINTS_COUNTER_BLOCK);
+                        output.accept(ModBlocks.SHOTCLOCK_BLOCK);
+                        output.accept(ModBlocks.GAMECLOCK_BLOCK);
                     })
                     .build()
 

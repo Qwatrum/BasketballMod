@@ -1,0 +1,8 @@
+{
+  "parent": "basketball:block/shotclock_base",
+  "textures": {
+    "display": "basketball:block/shotclock_digit_7",
+    "particle": "basketball:block/shotclock_side",
+    "side": "basketball:block/shotclock_side"
+  }
+}

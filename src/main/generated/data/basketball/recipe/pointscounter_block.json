@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "group": "basketball",
+  "key": {
+    "b": "minecraft:black_concrete",
+    "i": "minecraft:iron_ingot",
+    "r": "minecraft:redstone"
+  },
+  "pattern": [
+    "bib",
+    "brb",
+    "bib"
+  ],
+  "result": {
+    "count": 6,
+    "id": "basketball:pointscounter_block"
+  }
+}
