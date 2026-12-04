@@ -1,0 +1,9 @@
+{
+  "parent": "minecraft:block/orientable_with_bottom",
+  "textures": {
+    "bottom": "basketball:block/shoemaker_bottom",
+    "front": "basketball:block/shoemaker_front",
+    "side": "basketball:block/shoemaker_side",
+    "top": "basketball:block/shoemaker_top"
+  }
+}

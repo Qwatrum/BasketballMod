@@ -24,6 +24,8 @@ public class ModCreativeModeTabs {
                         output.accept(ModItems.REFEREE_CHESTPLATE);
                         output.accept(ModItems.REFEREE_LEGGINGS);
                         output.accept(ModItems.REFEREE_BOOTS);
+                        output.accept(ModItems.SHOE_LEATHER);
+                        output.accept(ModItems.SHOES_BOOTS);
                         output.accept(ModBlocks.RIM_BLOCK);
                         output.accept(ModBlocks.NET_BLOCK);
                         output.accept(ModBlocks.BACKBOARD_BLOCK);
@@ -31,6 +33,7 @@ public class ModCreativeModeTabs {
                         output.accept(ModBlocks.POINTS_COUNTER_BLOCK);
                         output.accept(ModBlocks.SHOTCLOCK_BLOCK);
                         output.accept(ModBlocks.GAMECLOCK_BLOCK);
+                        output.accept(ModBlocks.SHOEMAKER);
                     })
                     .build()
 

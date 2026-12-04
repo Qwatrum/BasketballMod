@@ -1,6 +1,7 @@
 package de.qwatrum.basketball;
 
 import de.qwatrum.basketball.block.ModBlocks;
+import de.qwatrum.basketball.block.entity.ModBlockEntities;
 import de.qwatrum.basketball.bossbar.ModStatusBar;
 import de.qwatrum.basketball.coach.CoachAnswer;
 import de.qwatrum.basketball.creativemodetab.ModCreativeModeTabs;
@@ -8,6 +9,7 @@ import de.qwatrum.basketball.entity.ModEntities;
 import de.qwatrum.basketball.entity.custom.BasketballEntity;
 import de.qwatrum.basketball.entity.custom.CoachEntity;
 import de.qwatrum.basketball.item.ModItems;
+import de.qwatrum.basketball.menu.ModMenuTypes;
 import de.qwatrum.basketball.networking.ModPackets;
 import de.qwatrum.basketball.sound.ModSounds;
 import net.fabricmc.api.ModInitializer;
@@ -46,7 +48,9 @@ public class Basketball implements ModInitializer {
         ModPackets.registerPackets();
         ModStatusBar.register();
         ModSounds.registerSounds();
-
+        ModBlockEntities.registerBlockEntities();
+        ModMenuTypes.registerModMenuTypes();
+        
         FabricDefaultAttributeRegistry.register(ModEntities.BASKETBALL, BasketballEntity.createAttributes());
         FabricDefaultAttributeRegistry.register(ModEntities.COACH, CoachEntity.createAttributes());
 

@@ -13,9 +13,7 @@ import net.minecraft.client.data.models.ItemModelGenerators;
 import net.minecraft.client.data.models.MultiVariant;
 import net.minecraft.client.data.models.blockstates.MultiVariantGenerator;
 import net.minecraft.client.data.models.blockstates.PropertyDispatch;
-import net.minecraft.client.data.models.model.ModelTemplate;
-import net.minecraft.client.data.models.model.TextureMapping;
-import net.minecraft.client.data.models.model.TextureSlot;
+import net.minecraft.client.data.models.model.*;
 import net.minecraft.client.resources.model.sprite.Material;
 import net.minecraft.resources.Identifier;
 import net.minecraft.world.item.equipment.trim.TrimMaterials.Palette;
@@ -105,6 +103,7 @@ public class ModModelProvider extends FabricModelProvider {
 
         blockModelGenerators.blockStateOutput.accept(MultiVariantGenerator.dispatch(ModBlocks.GAMECLOCK_BLOCK).with(gameclock_dispatch).with(BlockModelGenerators.ROTATION_HORIZONTAL_FACING));
 
+        blockModelGenerators.createHorizontallyRotatedBlock(ModBlocks.SHOEMAKER, TexturedModel.ORIENTABLE);
     }
 
     @Override
@@ -113,11 +112,13 @@ public class ModModelProvider extends FabricModelProvider {
         itemModelGenerators.declareCustomModelItem(ModItems.BASKETBALL);
         itemModelGenerators.declareCustomModelItem(ModItems.CRAFTORADE);
         itemModelGenerators.declareCustomModelItem(ModItems.WHISTLE);
+        itemModelGenerators.generateFlatItem(ModItems.SHOE_LEATHER, ModelTemplates.FLAT_ITEM);
 
         Map<Palette, Palette> map = new HashMap<>();
         itemModelGenerators.generateTrimmableItem(ModItems.REFEREE_CHESTPLATE, ItemModelGenerators.TRIM_PREFIX_CHESTPLATE, false, map);
         itemModelGenerators.generateTrimmableItem(ModItems.REFEREE_LEGGINGS, ItemModelGenerators.TRIM_PREFIX_LEGGINGS, false, map);
         itemModelGenerators.generateTrimmableItem(ModItems.REFEREE_BOOTS, ItemModelGenerators.TRIM_PREFIX_BOOTS, false, map);
+        itemModelGenerators.generateTrimmableItem(ModItems.SHOES_BOOTS, ItemModelGenerators.TRIM_PREFIX_BOOTS, false, map);
 
 
     }

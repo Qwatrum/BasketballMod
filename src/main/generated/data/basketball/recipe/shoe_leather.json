@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "group": "basketball",
+  "ingredients": [
+    "minecraft:leather",
+    "minecraft:black_dye"
+  ],
+  "result": {
+    "id": "basketball:shoe_leather"
+  }
+}

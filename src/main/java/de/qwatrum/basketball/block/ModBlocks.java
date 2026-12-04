@@ -50,6 +50,10 @@ public class ModBlocks {
             .strength(2f)
     ));
 
+    public static final Block SHOEMAKER = registerBlock("shoemaker", properties -> new ShoeMakerBlock(properties
+            .strength(3f)
+    ));
+
     public static void registerModBlocks() {
 
     }

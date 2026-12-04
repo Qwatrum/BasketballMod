@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=east": {
+      "model": "basketball:block/shoemaker",
+      "y": 90
+    },
+    "facing=north": {
+      "model": "basketball:block/shoemaker"
+    },
+    "facing=south": {
+      "model": "basketball:block/shoemaker",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "basketball:block/shoemaker",
+      "y": 270
+    }
+  }
+}

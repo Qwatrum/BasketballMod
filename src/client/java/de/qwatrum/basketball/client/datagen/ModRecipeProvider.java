@@ -142,6 +142,21 @@ public class ModRecipeProvider extends FabricRecipeProvider {
                         .unlockedBy(getHasName(Items.CONCRETE.black()), has(Blocks.CONCRETE.black()))
                         .group("basketball")
                         .save(output);
+                shaped(RecipeCategory.MISC, ModBlocks.SHOEMAKER, 1)
+                        .pattern("ll")
+                        .pattern("bb")
+                        .pattern("bb")
+                        .define('b', Blocks.BIRCH_PLANKS)
+                        .define('l', Items.LEATHER)
+                        .unlockedBy(getHasName(Items.LEATHER), has(Items.LEATHER))
+                        .group("basketball")
+                        .save(output);
+                shapeless(RecipeCategory.MISC, ModItems.SHOE_LEATHER, 1)
+                        .requires(Items.LEATHER)
+                        .requires(Items.DYE.black())
+                        .unlockedBy(getHasName(Items.LEATHER), has(Items.LEATHER))
+                        .group("basketball")
+                        .save(output);
             }
         };
     }

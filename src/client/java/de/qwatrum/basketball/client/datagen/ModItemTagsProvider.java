@@ -21,6 +21,6 @@ public class ModItemTagsProvider extends FabricTagsProvider.ItemTagsProvider {
 
         getOrCreateRawBuilder(ItemTags.CHEST_ARMOR).add(TagEntry.element(Identifier.fromNamespaceAndPath(Basketball.MOD_ID, "referee_chestplate")));
         getOrCreateRawBuilder(ItemTags.LEG_ARMOR).add(TagEntry.element(Identifier.fromNamespaceAndPath(Basketball.MOD_ID, "referee_leggings")));
-        getOrCreateRawBuilder(ItemTags.FOOT_ARMOR).add(TagEntry.element(Identifier.fromNamespaceAndPath(Basketball.MOD_ID, "referee_boots")));
+        getOrCreateRawBuilder(ItemTags.FOOT_ARMOR).add(TagEntry.element(Identifier.fromNamespaceAndPath(Basketball.MOD_ID, "referee_boots"))).add(TagEntry.element(Identifier.fromNamespaceAndPath(Basketball.MOD_ID, "shoes_boots")));
     }
 }

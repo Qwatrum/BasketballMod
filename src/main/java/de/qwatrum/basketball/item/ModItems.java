@@ -48,6 +48,15 @@ public class ModItems {
                     .humanoidArmor(ModArmorMaterials.BASKETBALL_ARMOR_MATERIAL, ArmorType.BOOTS)
             ));
 
+    public static final Item SHOES_BOOTS = registerItem("shoes_boots",
+            properties -> new Item(properties
+                    .humanoidArmor(ModArmorMaterials.BASKETBALL_ARMOR_MATERIAL, ArmorType.BOOTS)
+            ));
+
+    public static final Item SHOE_LEATHER = registerItem("shoe_leather",
+            properties -> new Item(properties
+                    .stacksTo(64)
+            ));
     private static Item registerItem(String name, Function<Item.Properties, Item> function) {
         return Registry.register(BuiltInRegistries.ITEM, Identifier.fromNamespaceAndPath(Basketball.MOD_ID, name), function.apply(new Item.Properties().setId(ResourceKey.create(Registries.ITEM, Identifier.fromNamespaceAndPath(Basketball.MOD_ID, name)))));
     }
