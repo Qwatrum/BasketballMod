@@ -167,7 +167,7 @@
 - the basketball shoe can only be made using the shoe maker
 
 ## How to use:
-Get it on Modrinth [here](https://modrinth.com/mod/basketball) or build it on your own
+Get it on Modrinth [here](https://modrinth.com/mod/basketballmod) or build it on your own
 
 ## Target audience:
 
