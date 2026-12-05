@@ -1,0 +1,9 @@
+{
+  "values": [
+    "basketball:backboard_block",
+    "basketball:gameclock_block",
+    "basketball:shotclock_block",
+    "basketball:pointscounter_block",
+    "basketball:rim_block"
+  ]
+}

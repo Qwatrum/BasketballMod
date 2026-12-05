@@ -20,10 +20,12 @@ public class ModBlocks {
 
     public static final Block RIM_BLOCK = registerBlock("rim_block", properties -> new RimBlock(properties
             .strength(2f)
+            .requiresCorrectToolForDrops()
     ));
 
     public static final Block BACKBOARD_BLOCK = registerBlock("backboard_block", properties -> new BackboardBlock(properties
             .strength(2f)
+            .requiresCorrectToolForDrops()
     ));
 
     public static final Block NET_BLOCK = registerBlock("net_block", properties -> new NetBlock(properties
@@ -35,23 +37,28 @@ public class ModBlocks {
             .ignitedByLava()
             .jumpFactor(1.1f)
             .sound(SoundType.WOOD)
+            .requiresCorrectToolForDrops()
     ));
 
 
     public static final Block POINTS_COUNTER_BLOCK = registerBlock("pointscounter_block", properties -> new PointsCounterBlock(properties
             .strength(2f)
+            .requiresCorrectToolForDrops()
     ));
 
     public static final Block SHOTCLOCK_BLOCK = registerBlock("shotclock_block", properties -> new ShotclockBlock(properties
             .strength(2f)
+            .requiresCorrectToolForDrops()
     ));
 
     public static final Block GAMECLOCK_BLOCK = registerBlock("gameclock_block", properties -> new GameclockBlock(properties
             .strength(2f)
+            .requiresCorrectToolForDrops()
     ));
 
     public static final Block SHOEMAKER = registerBlock("shoemaker", properties -> new ShoeMakerBlock(properties
             .strength(3f)
+            .requiresCorrectToolForDrops()
     ));
 
     public static void registerModBlocks() {

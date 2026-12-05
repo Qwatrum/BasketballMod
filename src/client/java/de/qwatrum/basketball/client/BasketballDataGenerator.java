@@ -19,5 +19,9 @@ public class BasketballDataGenerator implements DataGeneratorEntrypoint {
         pack.addProvider(ModEquipementAssetProvider::new);
 
         pack.addProvider(ModItemTagsProvider::new);
+
+        pack.addProvider(ModBlockTagsProvider::new);
+
+        pack.addProvider(ModBlockLootTableProvider::new);
     }
 }
